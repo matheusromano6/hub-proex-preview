@@ -1,0 +1,16 @@
+{
+  "name": "HUB PROEX",
+  "short_name": "HUB PROEX",
+  "description": "UCEs, turmas, formulários e eventos da Pró-Reitoria de Extensão",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f7",
+  "theme_color": "#14625c",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
